@@ -59,7 +59,7 @@ Manual steps after the first installation:
 | Tool | How it follows dark and light |
 |------|-------------------------------|
 | Ghostty | `theme = light:Rose Pine Dawn,dark:Rose Pine Moon` |
-| tmux, Starship, fzf, eza, lazygit, zsh syntax highlighting | use the terminal's 16 colours, which Ghostty sets |
+| tmux, Starship, fzf, eza, lazygit, lnav, zsh syntax highlighting | use the terminal's 16 colours, which Ghostty sets |
 | NeoVim | detects the terminal background and reloads the colorscheme |
 | bat, delta in lazygit | detect the terminal background |
 | delta on the command line | `~/scripts/delta-pager.sh` asks macOS |

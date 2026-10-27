@@ -2,7 +2,7 @@
 
 set -e
 
-FOLDERS=("aerospace" "bat" "ghostty" "git" "ideavim" "lazygit" "mise" "nvim" "sesh" "sketchybar" "starship" "tmux" "zsh")
+FOLDERS=("aerospace" "bat" "ghostty" "git" "ideavim" "lazygit" "lnav" "mise" "nvim" "sesh" "sketchybar" "starship" "tmux" "zsh")
 
 TARGET_DIR="$HOME"
 

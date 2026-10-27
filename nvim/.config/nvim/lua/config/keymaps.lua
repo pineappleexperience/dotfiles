@@ -15,6 +15,24 @@ vim.keymap.set("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagn
 -- Exit terminal mode
 vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Exit terminal mode" })
 
+-- Small terminal at the bottom. Hiding it keeps the shell running.
+local small_term = { buf = -1, win = -1 }
+vim.keymap.set("n", "<leader>tt", function()
+	if vim.api.nvim_win_is_valid(small_term.win) then
+		vim.api.nvim_win_hide(small_term.win)
+		return
+	end
+	vim.cmd("botright 15split")
+	small_term.win = vim.api.nvim_get_current_win()
+	if vim.api.nvim_buf_is_valid(small_term.buf) then
+		vim.api.nvim_win_set_buf(small_term.win, small_term.buf)
+	else
+		vim.cmd.terminal()
+		small_term.buf = vim.api.nvim_get_current_buf()
+	end
+	vim.cmd.startinsert()
+end, { desc = "[T]oggle small [t]erminal" })
+
 vim.keymap.set("n", "<left>", '<cmd>echo "Use h to move!!"<CR>')
 vim.keymap.set("n", "<right>", '<cmd>echo "Use l to move!!"<CR>')
 vim.keymap.set("n", "<up>", '<cmd>echo "Use k to move!!"<CR>')

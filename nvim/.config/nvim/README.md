@@ -129,6 +129,7 @@ task).
 | `<C-w>q` | Close the window |
 | `<C-h/j/k/l>` | Move between windows (and tmux panes) |
 | `<C-w>=` / `<C-w>o` | Equal sizes / keep only the current window |
+| `<leader>tt` | Toggle a small terminal at the bottom, the shell keeps running while it is hidden. `<Esc><Esc>` leaves terminal mode |
 
 Opening a file or class somewhere else:
 
